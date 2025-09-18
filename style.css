@@ -1,0 +1,7 @@
+ body { background: #f4f6f8; }
+    nav { background: #222; }
+    nav .navbar-brand { font-weight: bold; color: white !important; }
+    .auth-buttons .btn { margin-left: 10px; }
+    #welcome { font-size: 1.2rem; font-weight: bold; }
+    #show .card { border-radius: 10px; overflow: hidden;
+     }
